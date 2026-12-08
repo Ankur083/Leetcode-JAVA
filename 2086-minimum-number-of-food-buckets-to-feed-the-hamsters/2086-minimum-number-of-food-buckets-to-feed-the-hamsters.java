@@ -5,7 +5,7 @@ class Solution {
         char[] arr = hamsters.toCharArray();
         int n = arr.length;
 
-        for (int i = 0; i < n; ++i) {
+        for (int i = 0; i < n; i++) {
 
             if (arr[i] == 'H') {
                 if (i + 1 < arr.length && arr[i + 1] == '.') {
